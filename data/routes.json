@@ -7,7 +7,7 @@
   {"n": "20825/20826", "l": "Bilaspur – Nagpur", "t": "cc", "s": ["BSP", "R", "DURG", "RJN", "DGG", "G", "NGP"], "note": "", "u": [], "km": 412, "k": [0, 110, 148, 178, 210, 283, 412]},
   {"n": "22301/22302", "l": "Howrah – New Jalpaiguri", "t": "cc", "s": ["HWH", "BHP", "MLDT", "BOE", "KNE", "NJP"], "note": "", "u": [], "km": 565, "k": [0, 146, 331, 422, 478, 565]},
   {"n": "20833/20834", "l": "Visakhapatnam – Secunderabad", "t": "cc", "s": ["VSKP", "SLO", "RJY", "BZA", "KMT", "WL", "SC"], "note": "", "u": [], "km": 700, "k": [0, 151, 201, 350, 450, 558, 700]},
-  {"n": "22223/22224", "l": "Mumbai CSMT – Sainagar Shirdi", "t": "cc", "s": ["CSMT", "DR", "TNA", "KYN", "NK", "SNSI"], "note": "", "u": [], "km": 338, "k": [0, 9, 33, 51, 183, 338]},
+  {"n": "22223/22224", "l": "Mumbai CSMT – Sainagar Shirdi", "t": "cc", "s": ["CSMT", "DR", "TNA", "KYN", "NK", "MMR", "SNSI"], "note": "The Manmad halt is experimental, from 27 November 2026.", "u": ["MMR"], "km": 339, "k": [0, 9, 33, 51, 183, 256, 339]},
   {"n": "22225/22226", "l": "Mumbai CSMT – Solapur", "t": "cc", "s": ["CSMT", "DR", "TNA", "KYN", "PUNE", "DD", "KWV", "SUR"], "note": "", "u": [], "km": 451, "k": [0, 9, 33, 51, 189, 264, 372, 451]},
   {"n": "20171/20172", "l": "Rani Kamlapati – Hazrat Nizamuddin", "t": "cc", "s": ["RKMP", "VGLJ", "GWL", "AGC", "NZM"], "note": "", "u": [], "km": 702, "k": [0, 298, 396, 514, 702]},
   {"n": "20701/20702", "l": "Secunderabad – Tirupati", "t": "cc", "s": ["SC", "NLDA", "MRGA", "GNT", "OGL", "NLR", "TPTY"], "note": "", "u": [], "km": 663, "k": [0, 110, 148, 281, 414, 531, 663]},
