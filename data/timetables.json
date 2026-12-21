@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-14",
+  "checked": "2026-12-21",
   "trains": {
     "20901": {
       "route": "20901/20902",
@@ -131,11 +131,8 @@
         "BAHL": ["09:56", "09:58"],
         "SINA": ["11:10", null]
       },
-      "src": [
-        "https://www.confirmtkt.com/train-schedule/26401-VANDE-BHARAT-EXP",
-        "https://etrain.info/train/Vande-Bharat-Exp-26401/schedule"
-      ],
-      "checked": "2026-11-23"
+      "src": ["https://www.confirmtkt.com/train-schedule/26401-Vande-Bharat-Exp"],
+      "checked": "2026-12-21"
     },
     "26402": {
       "route": "26401/26402",
@@ -183,6 +180,41 @@
       "src": ["https://www.confirmtkt.com/train-schedule/26404-VANDE-BHARAT-EXP"],
       "checked": "2026-12-14",
       "note": "RailMitra still shows an older timetable ending at Katra."
+    },
+    "26407": {
+      "route": "26407/26408",
+      "from": "JAT",
+      "to": "SINA",
+      "days": ["Sun", "Mon", "Tue", "Thu", "Fri", "Sat"],
+      "times": {
+        "JAT": [null, "10:30"],
+        "MCTM": ["11:34", "11:36"],
+        "SVDK": ["12:10", "12:15"],
+        "SINA": ["15:10", null]
+      },
+      "src": [
+        "https://www.confirmtkt.com/train-schedule/26407-vande-bharat-exp",
+        "https://www.etvbharat.com/en/bharat/jk-gets-another-rail-connectivity-boost-as-3rd-vande-bharat-train-departs-from-jammu-towards-srinagar-enn26121703995"
+      ],
+      "checked": "2026-12-21"
+    },
+    "26408": {
+      "route": "26407/26408",
+      "from": "SINA",
+      "to": "JAT",
+      "days": ["Sun", "Mon", "Tue", "Thu", "Fri", "Sat"],
+      "times": {
+        "SINA": [null, "16:00"],
+        "SVDK": ["18:55", "19:00"],
+        "MCTM": ["19:25", "19:27"],
+        "JAT": ["20:40", null]
+      },
+      "src": [
+        "https://www.etvbharat.com/en/bharat/jk-gets-another-rail-connectivity-boost-as-3rd-vande-bharat-train-departs-from-jammu-towards-srinagar-enn26121703995",
+        "https://www.ixigo.com/by-train-rail/srinagar-to-jammu-by-train"
+      ],
+      "checked": "2026-12-21",
+      "note": "New service. The Katra and Udhampur times come from a news report of the railway's timetable; ixigo confirms the Srinagar and Jammu times and the day off."
     },
     "26406": {
       "route": "26405/26406",
@@ -257,8 +289,8 @@
         "AGC": ["20:55", "21:00"],
         "NZM": ["23:10", null]
       },
-      "src": ["https://www.confirmtkt.com/train-schedule/22469-vande-bharat-exp"],
-      "checked": "2026-11-23"
+      "src": ["https://www.confirmtkt.com/train-schedule/22469-VANDE-BHARAT-EXP"],
+      "checked": "2026-12-21"
     },
     "20176": {
       "route": "20175/20176",
@@ -344,9 +376,9 @@
         "BZU": ["11:58", "12:00"],
         "NGP": ["14:35", null]
       },
-      "src": ["https://confirmtkt.com/train-schedule/20911"],
-      "checked": "2026-11-23",
-      "note": "One listing shows all seven days; IVB assumes no Sunday run."
+      "src": ["https://www.confirmtkt.com/train-schedule/20911-NGP-VANDEBHARAT"],
+      "checked": "2026-12-21",
+      "note": "One listing shows all seven days; IVB follows ConfirmTkt, which gives no Sunday run."
     },
     "20101": {
       "route": "20101/20102",
@@ -382,12 +414,8 @@
         "SLO": ["11:23", "11:25"],
         "VSKP": ["13:50", null]
       },
-      "src": [
-        "https://www.confirmtkt.com/train-schedule/20707",
-        "https://erail.in/train-enquiry/20707",
-        "https://etrain.info/train/Vskp-Vandebharat-20707/schedule"
-      ],
-      "checked": "2026-11-23"
+      "src": ["https://www.confirmtkt.com/train-schedule/20707-VSKP-VANDEBHARAT"],
+      "checked": "2026-12-21"
     },
     "20678": {
       "route": "20677/20678",
@@ -679,8 +707,8 @@
         "GZB": ["05:23+1", "05:25+1"],
         "NDLS": ["06:10+1", null]
       },
-      "src": ["https://www.confirmtkt.com/train-schedule/27421"],
-      "checked": "2026-11-23",
+      "src": ["https://www.ixigo.com/trains/27421"],
+      "checked": "2026-12-21",
       "sleeper": true
     },
     "27422": {
@@ -872,12 +900,8 @@
         "GAYA": ["14:25", "14:30"],
         "PNBE": ["15:55", null]
       },
-      "src": [
-        "https://www.confirmtkt.com/train-schedule/21893",
-        "https://etrain.info/train/Vande-Bharat-Exp-21893/schedule",
-        "https://erail.in/train-enquiry/21893"
-      ],
-      "checked": "2026-11-23",
+      "src": ["https://www.confirmtkt.com/train-schedule/21893-VANDE-BHARAT-EXP"],
+      "checked": "2026-12-21",
       "via": "Barkakana"
     },
     "20887": {
@@ -915,7 +939,7 @@
         "SBIB": ["12:05", null]
       },
       "src": ["https://www.confirmtkt.com/train-schedule/12461-VANDE-BHARAT-EXP"],
-      "checked": "2026-11-23"
+      "checked": "2026-12-21"
     },
     "20102": {
       "route": "20101/20102",
@@ -995,12 +1019,8 @@
         "TDL": ["21:17", "21:19"],
         "AGC": ["22:20", null]
       },
-      "src": [
-        "https://www.confirmtkt.com/train-schedule/20175-VANDE-BHARAT-EXP",
-        "https://etrain.info/train/Vande-Bharat-Exp-20175/schedule",
-        "https://erail.in/train-enquiry/20175"
-      ],
-      "checked": "2026-11-23",
+      "src": ["https://www.confirmtkt.com/train-schedule/20175-VANDE-BHARAT-EXP"],
+      "checked": "2026-12-21",
       "note": "Timetable sites now give Banaras as BNRS."
     },
     "20608": {
@@ -1033,8 +1053,8 @@
         "TEN": ["12:38", "12:40"],
         "NCJ": ["13:50", null]
       },
-      "src": ["https://www.confirmtkt.com/train-schedule/20627-MS-NCJ-VB-EXP"],
-      "checked": "2026-11-23"
+      "src": ["https://www.confirmtkt.com/train-schedule/20627-Ms-Ncj-Vb-Exp"],
+      "checked": "2026-12-21"
     },
     "20628": {
       "route": "20627/20628",
@@ -1144,8 +1164,8 @@
         "TUP": ["19:18", "19:20"],
         "CBE": ["20:15", null]
       },
-      "src": ["https://confirmtkt.com/train-schedule/20643"],
-      "checked": "2026-11-23"
+      "src": ["https://www.confirmtkt.com/train-schedule/20643-Cbe-Vandebharat"],
+      "checked": "2026-12-21"
     },
     "20644": {
       "route": "20643/20644",
@@ -1195,13 +1215,11 @@
         "DWR": ["12:00", null]
       },
       "src": [
-        "https://www.trainspnrstatus.com/train-schedule/20661",
-        "https://www.ixigo.com/trains/20661",
-        "https://www.confirmtkt.com/train-seat-availability/20661-dwr-vande-bharat",
+        "https://www.confirmtkt.com/train-schedule/20661-DWR-VANDE-BHARAT",
         "https://etrain.info/train/Dwr-Vande-Bharat-20661/schedule"
       ],
-      "checked": "2026-11-23",
-      "note": "Two timetable sites show it daily; Wikipedia and the return train, 20662, say it does not run on Tuesdays. etrain gives Davangere, Haveri and Hubballi about 15 minutes earlier; trainspnrstatus and ixigo agree with IVB."
+      "checked": "2026-12-21",
+      "note": "etrain gives Davangere, Haveri and Hubballi about 15 minutes earlier (seen in November 2026); ConfirmTkt agrees with IVB."
     },
     "20662": {
       "route": "20661/20662",
@@ -1329,13 +1347,8 @@
         "KJM": ["12:23", "12:25"],
         "BNC": ["13:00", null]
       },
-      "src": [
-        "https://etrain.info/train/Mdu-Bnc-Vb-Exp-20671/schedule",
-        "https://erail.in/train-enquiry/20671",
-        "https://www.confirmtkt.com/train-schedule/20671-MDU-BNC-VB-EXP"
-      ],
-      "checked": "2026-11-23",
-      "note": "ConfirmTkt gives Karur 08:03/08:05, Krishnarajapuram 12:30/12:32 and ends at SMVT Bengaluru; etrain and erail agree with IVB."
+      "src": ["https://www.confirmtkt.com/train-schedule/20671-"],
+      "checked": "2026-12-21"
     },
     "20672": {
       "route": "20671/20672",
@@ -1408,8 +1421,12 @@
         "BVRT": ["13:14", "13:15"],
         "NS": ["14:10", null]
       },
-      "src": ["https://confirmtkt.com/train-schedule/20677"],
-      "checked": "2026-11-23"
+      "src": [
+        "https://www.ixigo.com/trains/20677",
+        "https://www.confirmtkt.com/train-schedule/20677-BZA-VANDEBHARAT"
+      ],
+      "checked": "2026-12-21",
+      "note": "An undated ConfirmTkt page gives Nellore 08:39/08:40, Ongole 10:09/10:10, Tenali 11:21/11:22 and Vijayawada 11:45/11:50; IVB follows ixigo."
     },
     "20701": {
       "route": "20701/20702",
@@ -1603,8 +1620,8 @@
         "VZM": ["12:30", "12:32"],
         "VSKP": ["13:55", null]
       },
-      "src": ["https://www.confirmtkt.com/train-schedule/20829-VANDE-BHARAT-EXP"],
-      "checked": "2026-11-23"
+      "src": ["https://www.confirmtkt.com/train-schedule/20829-VANDE-BHARAT"],
+      "checked": "2026-12-21"
     },
     "20830": {
       "route": "20829/20830",
@@ -1749,11 +1766,8 @@
         "CKP": ["09:58", "10:00"],
         "ROU": ["12:05", null]
       },
-      "src": [
-        "https://erail.in/train-enquiry/20871",
-        "https://www.confirmtkt.com/train-seat-availability/20871-vande-bharat-exp"
-      ],
-      "checked": "2026-11-23"
+      "src": ["https://www.confirmtkt.com/train-schedule/20871-VANDE-BHARAT-EXP"],
+      "checked": "2026-12-21"
     },
     "20888": {
       "route": "20887/20888",
@@ -1793,11 +1807,8 @@
         "BALU": ["22:43", "22:45"],
         "BAM": ["23:55", null]
       },
-      "src": [
-        "https://www.confirmtkt.com/train-schedule/20891-VANDE-BHARAT-EXP",
-        "https://erail.in/train-enquiry/20891"
-      ],
-      "checked": "2026-11-23"
+      "src": ["https://www.confirmtkt.com/train-schedule/20891-Vande-Bharat-Exp"],
+      "checked": "2026-12-21"
     },
     "20892": {
       "route": "20891/20892",
@@ -1857,11 +1868,8 @@
         "MURI": ["20:25", "20:27"],
         "RNC": ["22:00", null]
       },
-      "src": [
-        "https://erail.in/train-enquiry/20897",
-        "https://www.confirmtkt.com/train-seat-availability/20897-vande-bharat-exp"
-      ],
-      "checked": "2026-11-23"
+      "src": ["https://www.confirmtkt.com/train-schedule/20897-VANDE-BHARAT-EXP"],
+      "checked": "2026-12-21"
     },
     "20898": {
       "route": "20897/20898",
@@ -1997,11 +2005,10 @@
         "SNSI": ["11:30", null]
       },
       "src": [
-        "https://www.confirmtkt.com/train-schedule/22223",
-        "https://hellorail.in/mumbai-shirdi-vande-bharat-manmad-halt/",
-        "https://etrain.info/train/Snsi-Vandebharat-22223/schedule"
+        "https://www.confirmtkt.com/train-schedule/22223-SNSI-VANDEBHARAT",
+        "https://hellorail.in/mumbai-shirdi-vande-bharat-manmad-halt/"
       ],
-      "checked": "2026-12-07",
+      "checked": "2026-12-21",
       "note": "Experimental Manmad halt from 27 November 2026 (HelloRail); ConfirmTkt and erail show it, etrain does not yet."
     },
     "22224": {
@@ -2118,14 +2125,15 @@
         "GTL": ["09:00", "09:05"],
         "ATP": ["10:03", "10:05"],
         "SSPN": ["11:13", "11:15"],
-        "YNK": ["12:58", "13:00"],
-        "SMVB": ["14:10", null]
+        "YNK": ["13:03", "13:05"],
+        "SMVB": ["14:15", null]
       },
       "src": [
-        "https://www.confirmtkt.com/train-schedule/22231",
-        "https://www.railmitra.com/train-schedule/22231"
+        "https://www.confirmtkt.com/train-schedule/22231-SMVB-VANDEBHARAT",
+        "https://erail.in/train-enquiry/22231",
+        "https://www.ixigo.com/trains/22231"
       ],
-      "checked": "2026-11-23"
+      "checked": "2026-12-21"
     },
     "22232": {
       "route": "22231/22232",
@@ -2393,11 +2401,8 @@
         "CNB": ["09:26", "09:30"],
         "NDLS": ["14:05", null]
       },
-      "src": [
-        "https://www.confirmtkt.com/train-schedule/22415",
-        "https://etrain.info/train/Vande-Bharat-Exp-22415/schedule"
-      ],
-      "checked": "2026-11-23"
+      "src": ["https://www.ixigo.com/trains/22415"],
+      "checked": "2026-12-21"
     },
     "22416": {
       "route": "22415/22416",
@@ -2507,8 +2512,8 @@
         "UHL": ["10:36", "10:38"],
         "AADR": ["11:10", null]
       },
-      "src": ["https://www.confirmtkt.com/train-schedule/22447-vande-bharat-ex"],
-      "checked": "2026-11-23",
+      "src": ["https://www.confirmtkt.com/train-schedule/22447-VANDE-BHARAT-EX"],
+      "checked": "2026-12-21",
       "note": "Timetable sites disagree on the day off, Tuesday or Friday; IVB follows ConfirmTkt, the most recent, which gives Tuesday."
     },
     "22448": {
@@ -2622,11 +2627,8 @@
         "BEAS": ["19:58", "20:00"],
         "ASR": ["20:45", null]
       },
-      "src": [
-        "https://erail.in/train-enquiry/22487",
-        "https://www.confirmtkt.com/train-seat-availability/22487-vande-bharat-exp"
-      ],
-      "checked": "2026-11-23"
+      "src": ["https://www.ixigo.com/trains/22487"],
+      "checked": "2026-12-21"
     },
     "22489": {
       "route": "22489/22490",
@@ -2680,8 +2682,8 @@
         "DDU": ["21:30", "21:35"],
         "BSB": ["22:30", null]
       },
-      "src": ["https://www.confirmtkt.com/train-schedule/22499"],
-      "checked": "2026-11-23"
+      "src": ["https://www.confirmtkt.com/train-schedule/22499-VANDE-BHARAT-EXP"],
+      "checked": "2026-12-21"
     },
     "22500": {
       "route": "22499/22500",
@@ -2749,8 +2751,8 @@
         "RBL": ["11:34", "11:36"],
         "PRYJ": ["13:35", null]
       },
-      "src": ["https://www.confirmtkt.com/train-schedule/22549"],
-      "checked": "2026-11-23"
+      "src": ["https://www.confirmtkt.com/train-schedule/22549-VANDE-BHARAT-EXP"],
+      "checked": "2026-12-21"
     },
     "22550": {
       "route": "22549/22550",
@@ -2804,11 +2806,8 @@
         "DWK": ["12:42", "12:47"],
         "OKHA": ["13:20", null]
       },
-      "src": [
-        "https://www.confirmtkt.com/train-schedule/22925",
-        "https://etrain.info/train/Okha-Vande-Bharat-22925/schedule"
-      ],
-      "checked": "2026-11-23"
+      "src": ["https://www.confirmtkt.com/train-schedule/22925-OKHA-VANDE-B"],
+      "checked": "2026-12-21"
     },
     "22926": {
       "route": "22925/22926",
@@ -2871,11 +2870,8 @@
         "WR": ["16:58", "17:00"],
         "AJNI": ["18:25", null]
       },
-      "src": [
-        "https://www.confirmtkt.com/train-schedule/26101-AJNI-VANDEBHARAT",
-        "https://etrain.info/train/Ajni-Vandebharat-26101/schedule"
-      ],
-      "checked": "2026-11-23"
+      "src": ["https://www.confirmtkt.com/train-schedule/26101-Ajni-Vandebharat"],
+      "checked": "2026-12-21"
     },
     "26102": {
       "route": "26101/26102",
@@ -3032,8 +3028,8 @@
         "GGN": ["11:20", "11:22"],
         "DEC": ["11:55", null]
       },
-      "src": ["https://www.confirmtkt.com/train-schedule/26471-DEC-VANDE-BHARAT"],
-      "checked": "2026-11-23"
+      "src": ["https://www.confirmtkt.com/train-schedule/26471-Dec-Vande-Bharat"],
+      "checked": "2026-12-21"
     },
     "26472": {
       "route": "26471/26472",
@@ -3092,8 +3088,8 @@
         "CPJ": ["21:38", "21:40"],
         "GKP": ["22:30", null]
       },
-      "src": ["https://www.confirmtkt.com/train-schedule/26501-VANDE-BHARAT-EXP"],
-      "checked": "2026-11-23"
+      "src": ["https://www.confirmtkt.com/train-schedule/26501-Vande-Bharat-Exp"],
+      "checked": "2026-12-21"
     },
     "26502": {
       "route": "26501/26502",
@@ -3170,11 +3166,8 @@
         "BDL": ["21:00", "21:02"],
         "BSBS": ["23:10", null]
       },
-      "src": [
-        "https://www.confirmtkt.com/train-schedule/26505",
-        "https://etrain.info/train/Vande-Bharat-Exp-26505/schedule"
-      ],
-      "checked": "2026-11-23",
+      "src": ["https://www.confirmtkt.com/train-schedule/26505-Vande-Bharat-Exp"],
+      "checked": "2026-12-21",
       "note": "Timetable sites now give Banaras as BNRS."
     },
     "26652": {
